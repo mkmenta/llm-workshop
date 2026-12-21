@@ -1,0 +1,22 @@
+[project]
+name = "llm-workshop"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Mikel Menta Garde", email = "mmenta@notariado.org" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "torch==2.8.0",
+    "transformers==4.56.1",
+    "accelerate",  # needed by device_map="auto"
+    "numpy",
+    "matplotlib",
+    "tqdm",
+    "ipython",
+    "ipykernel",
+]
+
+[tool.uv]
+package = false
