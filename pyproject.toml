@@ -1,10 +1,10 @@
 [project]
 name = "llm-workshop"
 version = "0.1.0"
-description = "Add your description here"
+description = "LLM Workshop"
 readme = "README.md"
 authors = [
-    { name = "Mikel Menta Garde", email = "mmenta@notariado.org" }
+    { name = "Mikel Menta Garde" }
 ]
 requires-python = ">=3.12"
 dependencies = [
