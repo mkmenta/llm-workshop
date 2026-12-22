@@ -8,14 +8,16 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "torch==2.8.0",
-    "transformers==4.56.1",
-    "accelerate",  # needed by device_map="auto"
+    "torch>=2.8.0,<2.9.0",
+    "transformers>=5.23.0,<5.24.0",
+    "accelerate",
     "numpy",
     "matplotlib",
     "tqdm",
     "ipython",
     "ipykernel",
+    "bitsandbytes>=0.51.0",
+    "ipywidgets>=8.1.9",
 ]
 
 [tool.uv]
